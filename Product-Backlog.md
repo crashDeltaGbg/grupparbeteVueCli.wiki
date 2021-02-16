@@ -5,3 +5,4 @@
 >3. Som spelare vill jag kunna göra val för att kunna påverka mitt äventyr. (Sprint 1)
 >4. Som spelare vill jag kunna spara mitt äventyr för att kunna återuppta det vid ett senare tillfälle.(Sprint 2)
 >5. Som nybörjare vill jag få en introduktion/guide för att förstå spelets regler. (Sprint 1)
+>5. Som spelare vill jag få en stilistiskt tillfredställande upplevelse för att få en bättre upplevelse. (Sprint 2)
