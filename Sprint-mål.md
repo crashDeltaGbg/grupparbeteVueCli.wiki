@@ -4,3 +4,6 @@ Vi tror att detta kommer att vara en inkörningsport för textäventyr som rikta
 Detta kommer att vara åstadkommit när spelet har en fungerande Alpha.
 
 ### Sprint Mål 2
+Vi vill uppnå ett färdigt och bug-fritt spel.
+Vi tror att detta kommer erbjuda en spännande och lärorik spelupplevelse till användaren.
+Detta kommer att åstadkommas när spelet är färdigt för utgivning.
